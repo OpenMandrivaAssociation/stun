@@ -1,7 +1,7 @@
 Summary:        STUN server and client
 Name:           stun
 Version:        0.96
-Release:        7
+Release:        8
 License:        BSD
 Group:          System/Servers
 URL:            https://www.vovida.org/applications/downloads/stun/
@@ -68,9 +68,9 @@ This package contains the STUN client.
 %prep
 
 %setup -q -n stund
-%patch0 -p1
-%patch1 -p0
-%patch2 -p0
+%patch 0 -p1
+%patch 1 -p0
+%patch 2 -p0
 
 # strip away annoying ^M
 find -type f -exec dos2unix -U {} \;
